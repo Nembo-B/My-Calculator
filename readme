@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Professional website hosting cost calculator"
+    >
+
+    <meta
+        name="author"
+        content="Hosting Calculator"
+    >
+
+    <title>Hosting Calculator | Calculate Your Hosting Cost</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="site-header">
+
+        <div class="container nav-container">
+
+            <a href="#" class="logo">
+                HOST<span>CALC</span>
+            </a>
+
+            <nav class="navigation">
+
+                <a href="#calculator">Calculator</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+
+            </nav>
+
+            <a href="#calculator" class="nav-button">
+                Get Estimate
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+
+                    <p class="eyebrow">
+                        PROFESSIONAL WEB HOSTING
+                    </p>
+
+                    <h1>
+                        Calculate your
+                        <span>hosting cost.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Build your hosting package and instantly
+                        calculate the estimated cost of your website.
+                        Choose your hosting plan, domain, security,
+                        backups and additional services.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="#calculator"
+                            class="primary-button"
+                        >
+                            Start Calculating
+                        </a>
+
+                        <a
+                            href="#features"
+                            class="secondary-button"
+                        >
+                            View Features
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-card">
+
+                    <div class="card-top">
+
+                        <span>
+                            HOSTING ESTIMATE
+                        </span>
+
+                        <span class="status">
+                            READY
+                        </span>
+
+                    </div>
+
+                    <div class="card-price">
+                        GHS <span id="heroPrice">0.00</span>
+                    </div>
+
+                    <p>
+                        Build your package below
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CALCULATOR
+        ========================== -->
+
+        <section
+            class="calculator-section"
+            id="calculator"
+        >
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">
+                        HOSTING ESTIMATOR
+                    </p>
+
+                    <h2>
+                        Build your hosting package
+                    </h2>
+
+                    <p>
+                        Select the services you need and
+                        receive an instant price estimate.
+                    </p>
+
+                </div>
+
+
+                <div class="calculator-layout">
+
+
+                    <!-- LEFT SIDE -->
+
+                    <div class="calculator-form">
+
+
+                        <!-- HOSTING PLAN -->
+
+                        <div class="form-card">
+
+                            <div class="card-heading">
+
+                                <div>
+                                    <span class="number">
+                                        01
+                                    </span>
+
+                                    <h3>
+                                        Choose Hosting Plan
+                                    </h3>
+                                </div>
+
+                            </div>
+
+
+                            <div class="plan-grid">
+
+                                <label class="plan-option">
+
+                                    <input
+                                        type="radio"
+                                        name="hostingPlan"
+                                        value="50"
+                                        data-name="Basic Hosting"
+                                        checked
+                                    >
+
+                                    <div class="plan-content">
+
+                                        <strong>
+                                            Basic
+                                        </strong>
+
+                                        <span>
+                                            Personal websites
+                                        </span>
+
+                                        <b>
+                                            GHS 50
+                                            <small>/month</small>
+                                        </b>
+
+                                    </div>
+
+                                </label>
+
+
+                                <label class="plan-option">
+
+                                    <input
+                                        type="radio"
+                                        name="hostingPlan"
+                                        value="100"
+                                        data-name="Business Hosting"
+                                    >
+
+                                    <div class="plan-content">
+
+                                        <strong>
+                                            Business
+                                        </strong>
+
+                                        <span>
+                                            Business websites
+                                        </span>
+
+                                        <b>
+                                            GHS 100
+                                            <small>/month</small>
+                                        </b>
+
+                                    </div>
+
+                                </label>
+
+
+                                <label class="plan-option">
+
+                                    <input
+                                        type="radio"
+                                        name="hostingPlan"
+                                        value="180"
+                                        data-name="Premium Hosting"
+                                    >
+
+                                    <div class="plan-content">
+
+                                        <strong>
+                                            Premium
+                                        </strong>
+
+                                        <span>
+                                            High-performance websites
+                                        </span>
+
+                                        <b>
+                                            GHS 180
+                                            <small>/month</small>
+                                        </b>
+
+                                    </div>
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- DURATION -->
+
+                        <div class="form-card">
+
+                            <div class="card-heading">
+
+                                <div>
+
+                                    <span class="number">
+                                        02
+                                    </span>
+
+                                    <h3>
+                                        Hosting Duration
+                                    </h3>
+
+                                </div>
+
+                            </div>
+
+
+                            <label
+                                class="input-label"
+                                for="duration"
+                            >
+                                Select duration
+                            </label>
+
+                            <select id="duration">
+
+                                <option value="1">
+                                    1 Month
+                                </option>
+
+                                <option value="3">
+                                    3 Months
+                                </option>
+
+                                <option value="6">
+                                    6 Months
+                                </option>
+
+                                <option value="12" selected>
+                                    12 Months
+                                </option>
+
+                                <option value="24">
+                                    24 Months
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- ADDITIONAL SERVICES -->
+
+                        <div class="form-card">
+
+                            <div class="card-heading">
+
+                                <div>
+
+                                    <span class="number">
+                                        03
+                                    </span>
+
+                                    <h3>
+                                        Additional Services
+                                    </h3>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="service-list">
+
+
+                                <label class="service-option">
+
+                                    <div class="service-info">
+
+                                        <strong>
+                                            Domain Name
+                                        </strong>
+
+                                        <span>
+                                            Professional website domain
+                                        </span>
+
+                                    </div>
+
+                                    <div class="service-price">
+                                        GHS 120
+                                    </div>
+
+                                    <input
+                                        type="checkbox"
+                                        id="domain"
+                                    >
+
+                                </label>
+
+
+                                <label class="service-option">
+
+                                    <div class="service-info">
+
+                                        <strong>
+                                            SSL Certificate
+                                        </strong>
+
+                                        <span>
+                                            Website security certificate
+                                        </span>
+
+                                    </div>
+
+                                    <div class="service-price">
+                                        GHS 80
+                                    </div>
+
+                                    <input
+                                        type="checkbox"
+                                        id="ssl"
+                                    >
+
+                                </label>
+
+
+                                <label class="service-option">
+
+                                    <div class="service-info">
+
+                                        <strong>
+                                            Website Backup
+                                        </strong>
+
+                                        <span>
+                                            Automatic website backups
+                                        </span>
+
+                                    </div>
+
+                                    <div class="service-price">
+                                        GHS 50/month
+                                    </div>
+
+                                    <input
+                                        type="checkbox"
+                                        id="backup"
+                                    >
+
+                                </label>
+
+
+                                <label class="service-option">
+
+                                    <div class="service-info">
+
+                                        <strong>
+                                            Business Email
+                                        </strong>
+
+                                        <span>
+                                            Professional email address
+                                        </span>
+
+                                    </div>
+
+                                    <div class="service-price">
+                                        GHS 25/month
+                                    </div>
+
+                                    <input
+                                        type="checkbox"
+                                        id="email"
+                                    >
+
+                                </label>
+
+
+                                <label class="service-option">
+
+                                    <div class="service-info">
+
+                                        <strong>
+                                            Extra Storage
+                                        </strong>
+
+                                        <span>
+                                            Additional website storage
+                                        </span>
+
+                                    </div>
+
+                                    <div class="service-price">
+                                        GHS 30/month
+                                    </div>
+
+                                    <input
+                                        type="checkbox"
+                                        id="storage"
+                                    >
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- NUMBER OF WEBSITES -->
+
+                        <div class="form-card">
+
+                            <div class="card-heading">
+
+                                <div>
+
+                                    <span class="number">
+                                        04
+                                    </span>
+
+                                    <h3>
+                                        Number of Websites
+                                    </h3>
+
+                                </div>
+
+                            </div>
+
+
+                            <label
+                                class="input-label"
+                                for="websites"
+                            >
+                                Websites
+                            </label>
+
+                            <input
+                                type="number"
+                                id="websites"
+                                min="1"
+                                max="100"
+                                value="1"
+                            >
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            id="calculateButton"
+                            class="calculate-button"
+                        >
+                            Calculate My Hosting Cost
+                        </button>
+
+
+                        <button
+                            type="button"
+                            id="resetButton"
+                            class="reset-button"
+                        >
+                            Reset Calculator
+                        </button>
+
+                    </div>
+
+
+                    <!-- RIGHT SIDE -->
+
+                    <aside class="summary-card">
+
+                        <div class="summary-header">
+
+                            <span>
+                                YOUR ESTIMATE
+                            </span>
+
+                            <div class="summary-icon">
+                                $
+                            </div>
+
+                        </div>
+
+
+                        <div class="total-price">
+
+                            <small>
+                                Estimated Total
+                            </small>
+
+                            <h2>
+                                GHS
+                                <span id="totalPrice">
+                                    0.00
+                                </span>
+                            </h2>
+
+                        </div>
+
+
+                        <div class="summary-line">
+
+                            <span>
+                                Hosting
+                            </span>
+
+                            <strong id="hostingCost">
+                                GHS 0.00
+                            </strong>
+
+                        </div>
+
+
+                        <div class="summary-line">
+
+                            <span>
+                                Domain
+                            </span>
+
+                            <strong id="domainCost">
+                                GHS 0.00
+                            </strong>
+
+                        </div>
+
+
+                        <div class="summary-line">
+
+                            <span>
+                                SSL Certificate
+                            </span>
+
+                            <strong id="sslCost">
+                                GHS 0.00
+                            </strong>
+
+                        </div>
+
+
+                        <div class="summary-line">
+
+                            <span>
+                                Website Backup
+                            </span>
+
+                            <strong id="backupCost">
+                                GHS 0.00
+                            </strong>
+
+                        </div>
+
+
+                        <div class="summary-line">
+
+                            <span>
+                                Business Email
+                            </span>
+
+                            <strong id="emailCost">
+                                GHS 0.00
+                            </strong>
+
+                        </div>
+
+
+                        <div class="summary-line">
+
+                            <span>
+                                Extra Storage
+                            </span>
+
+                            <strong id="storageCost">
+                                GHS 0.00
+                            </strong>
+
+                        </div>
+
+
+                        <div class="summary-line">
+
+                            <span>
+                                Additional Websites
+                            </span>
+
+                            <strong id="websiteCost">
+                                GHS 0.00
+                            </strong>
+
+                        </div>
+
+
+                        <div class="summary-total">
+
+                            <span>
+                                TOTAL
+                            </span>
+
+                            <strong id="finalTotal">
+                                GHS 0.00
+                            </strong>
+
+                        </div>
+
+
+                        <div class="estimate-note">
+
+                            This is an estimated price.
+                            Final pricing can be adjusted
+                            by the hosting provider.
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            id="quoteButton"
+                            class="quote-button"
+                        >
+                            Request This Package
+                        </button>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FEATURES
+        ========================== -->
+
+        <section
+            class="features-section"
+            id="features"
+        >
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">
+                        BUILT FOR THE WEB
+                    </p>
+
+                    <h2>
+                        Ready to grow with your business
+                    </h2>
+
+                </div>
+
+
+                <div class="features-grid">
+
+
+                    <div class="feature-card">
+
+                        <span>
+                            01
+                        </span>
+
+                        <h3>
+                            Instant Calculation
+                        </h3>
+
+                        <p>
+                            Customers can calculate their
+                            estimated hosting costs instantly.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-card">
+
+                        <span>
+                            02
+                        </span>
+
+                        <h3>
+                            Mobile Friendly
+                        </h3>
+
+                        <p>
+                            The calculator automatically
+                            adapts to phones, tablets and
+                            desktop computers.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-card">
+
+                        <span>
+                            03
+                        </span>
+
+                        <h3>
+                            Hosting Ready
+                        </h3>
+
+                        <p>
+                            The application uses standard
+                            HTML, CSS and JavaScript and can
+                            later be uploaded to a web server.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-card">
+
+                        <span>
+                            04
+                        </span>
+
+                        <h3>
+                            Easy to Expand
+                        </h3>
+
+                        <p>
+                            More plans, services, payments,
+                            customer accounts and databases
+                            can be added later.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ABOUT
+        ========================== -->
+
+        <section
+            class="about-section"
+            id="about"
+        >
+
+            <div class="container about-grid">
+
+                <div>
+
+                    <p class="eyebrow">
+                        ABOUT THE CALCULATOR
+                    </p>
+
+                    <h2>
+                        A foundation for your hosting business.
+                    </h2>
+
+                </div>
+
+                <div>
+
+                    <p>
+                        This calculator is designed as a
+                        front-end web application. You can
+                        start by testing it locally in VS Code
+                        and later deploy it to a hosting server.
+                    </p>
+
+                    <p>
+                        As the project grows, it can be connected
+                        to a database, customer accounts,
+                        payment processing, email notifications,
+                        WhatsApp ordering and a real hosting
+                        management system.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <div>
+
+                <div class="logo">
+                    HOST<span>CALC</span>
+                </div>
+
+                <p>
+                    Professional hosting cost estimation.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <p>
+                    &copy; 2026 HostCalc.
+                    All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="js/calculator.js"></script>
+
+</body>
+</html>
